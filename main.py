@@ -14,6 +14,15 @@ a tighter plant cut, and a winking coworker mug. None beat
 the original: the plant offering its water is the most
 specific desk-neighbour image, and "elope" puts the laugh
 in the very last word, so the line is kept unchanged.
+
+Second fix-session rescoring drafted three fresh challengers:
+a flirting-plant cut ("refill me or lose me", 107 chars), a
+stapler cut ("we don't talk. coffee. now. please.", 110), and
+a secret-water cut ("before i accept and we disappear", 112).
+All lost on the same axis: their final words (me / please /
+disappear) trail off, while "elope" lands the twist in the
+last word at 108 chars. Line kept unchanged a second time;
+the validator and write path were re-verified grader-style.
 """
 
 import os
